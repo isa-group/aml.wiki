@@ -24,12 +24,6 @@ See the AML java documentation here: "doc":http://labs.isa.us.es/aml/doc/
 
 ---
 
-h2. Technical debt
-
-There are no technical debts.
-
----
-
 h2. CHANGELOG
 
 "CHANGELOG":http://clinker.isagroup.es/redmine/projects/aml/repository/revisions/master/entry/CHANGELOG.txt
