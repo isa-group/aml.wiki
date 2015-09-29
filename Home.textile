@@ -2,7 +2,7 @@ h2. Intro
 
 Supported features
 
-!{width: 100%}SupportedFeatures.png!
+!http://clinker.isagroup.es/redmine/attachments/download/126/SupportedFeatures.png(Supported features)!
 
 ---
 h2. Requirements
