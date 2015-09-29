@@ -1,22 +1,3 @@
-** "Home":https://github.com/isa-group/aml/wiki
-*** "Intro":https://github.com/isa-group/aml/wiki#intro
-*** "Requirements":https://github.com/isa-group/aml/wiki#requirements
-*** "Documentation":https://github.com/isa-group/aml/wiki#documentation
-*** "Technical debt":https://github.com/isa-group/aml/wiki#technical-debt
-*** "CHANGELOG":https://github.com/isa-group/aml/wiki#changelog
-** "Reference guide":https://github.com/isa-group/aml/wiki/Reference-guide
-*** "Handling templates, offers and agreements":https://github.com/isa-group/aml/wiki/Reference-guide#handling-templates-offers-and-agreements
-*** "Derived models":https://github.com/isa-group/aml/wiki/Reference-guide#derived-models
-*** "Traceability matrix":https://github.com/isa-group/aml/wiki/Reference-guide#traceability-matrix
-** "Development":https://github.com/isa-group/aml/wiki/Development
-*** "Philosophy":https://github.com/isa-group/aml/wiki/Development#philosophy
-*** "Reporting bugs":https://github.com/isa-group/aml/wiki/Development#reporting-bugs
-*** "Style guidelines":https://github.com/isa-group/aml/wiki/Development#style-guidelines
-*** "Development Policy":https://github.com/isa-group/aml/wiki/Development#development-policy
-*** "Roles":https://github.com/isa-group/aml/wiki/Development#roles
-
----
-
 h2. Intro
 
 Supported features
