@@ -12,7 +12,7 @@
 *** "Philosophy":https://github.com/isa-group/aml/wiki/Development#philosophy
 *** "Reporting bugs":https://github.com/isa-group/aml/wiki/Development#reporting-bugs
 *** "Style guidelines":https://github.com/isa-group/aml/wiki/Development#style-guidelines
-*** "Development Policy":https://github.com/isa-group/aml/wiki/Development#development-Policy
+*** "Development Policy":https://github.com/isa-group/aml/wiki/Development#development-policy
 *** "Roles":https://github.com/isa-group/aml/wiki/Development#roles
 
 ---
