@@ -2,7 +2,6 @@
 *** "Intro":https://github.com/isa-group/aml/wiki#intro
 *** "Requirements":https://github.com/isa-group/aml/wiki#requirements
 *** "Documentation":https://github.com/isa-group/aml/wiki#documentation
-*** "Technical debt":https://github.com/isa-group/aml/wiki#technical-debt
 *** "CHANGELOG":https://github.com/isa-group/aml/wiki#changelog
 ** "Reference guide":https://github.com/isa-group/aml/wiki/Reference-guide
 *** "Handling templates, offers and agreements":https://github.com/isa-group/aml/wiki/Reference-guide#handling-templates-offers-and-agreements
