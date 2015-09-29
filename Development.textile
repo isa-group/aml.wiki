@@ -1,5 +1,3 @@
-h2. Development
-
 h3. Philosophy
 
 AML developers focus efforts on two goals: simplicity (so people can actually use the platform) and robustness (so they create things that work). They also attempts to provide a well-designed, maintainable, and stable library for the future.
