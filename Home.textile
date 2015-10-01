@@ -21,7 +21,6 @@ If a bug has been reported in the forums, feel free to copy it into the issue tr
 h2. Style guidelines
 
 Please, follow these rules in order to make your code easy to read and understand by everybody.
-Not all existing code follows these rules, but all new code is expected to.
 
 * Comments and logs should be in English
 * Remove unuseful comments
