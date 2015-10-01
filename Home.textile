@@ -82,11 +82,11 @@ Diagram files:
 h2. Roles
 
 |_.Role                                      |_.Responsability                            |_.Assignee                     |
-|%{color:green}AML Maintainer%               |Coordinates the development                 |Juan Luis de la Fuente 
+|%AML Maintainer%                            |Coordinates the development                 |Juan Luis de la Fuente 
                                                                                            (jdelafuente@us.es)            |
-|%{color:midnightblue}AML Developer%         |Development tasks                           |Juan Luis de la Fuente 
+|%AML Developer%                             |Development tasks                           |Juan Luis de la Fuente 
                                                                                            (jdelafuente@us.es)            |
-|%{color:midnightblue}AML Developer%         |Development tasks                           |Carlos Müller Cejás
+|%AML Developer%                             |Development tasks                           |Carlos Müller Cejás
                                                                                            (cmuller@us.es)                |
 
 ---
