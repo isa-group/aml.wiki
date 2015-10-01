@@ -1,4 +1,4 @@
-h3. Philosophy
+h2. Philosophy
 
 AML developers focus efforts on two goals: simplicity (so people can actually use the platform) and robustness (so they create things that work). They also attempts to provide a well-designed, maintainable, and stable library for the future.
 
@@ -12,13 +12,13 @@ This means:
 But also accepting the inevitable presence of bugs, especially if they affect a small percentage of users and are easily worked around. 
 For those people who want to help to improve this project, we propose the development policy presented below.
 
-h3. Reporting bugs
+h2. Reporting bugs
 
 If you've found a bug, please add it to the issue tracker. The more specific you can be about the steps that lead to the problem, the better.
 
 If a bug has been reported in the forums, feel free to copy it into the issue tracker. Summarize the issue and link to the original forum posting.
 
-h3. Style guidelines
+h2. Style guidelines
 
 Please, follow these rules in order to make your code easy to read and understand by everybody.
 Not all existing code follows these rules, but all new code is expected to.
@@ -34,18 +34,18 @@ Not all existing code follows these rules, but all new code is expected to.
 
 More about java code style "here":http://google-styleguide.googlecode.com/svn/trunk/javaguide.html
 
-h3. Development Policy
+h2. Development Policy
 
 First of all, see our "style guidelines":http://clinker.isagroup.es/redmine/projects/aml/wiki/Wiki#Style-guidelines carefully. Then, read our policy before start to develop.
 
 AML uses git-flow philosophy. Please, read these guides carefully before start: "git-flow cheatsheet":http://danielkummer.github.io/git-flow-cheatsheet/ and "A successful Git branching model":http://nvie.com/posts/a-successful-git-branching-model/. 
 We recommend you to use "SourceTree":https://www.sourcetreeapp.com/ to handle repositories.
 
-* *First steps*
+h3. First steps
 
 If this is your first time working with AML, clone the AML repository: http://clinker.isagroup.es/scm/git/aml
 
-* *Developers*
+h3. Developers
 
 !http://isa-group.github.io/aml/images/develpolicy-dev.png!
 
@@ -53,7 +53,7 @@ If this is your first time working with AML, clone the AML repository: http://cl
 <pre>mvn test -Pcore-tests</pre>
 # Create file _#featureName.testresult_ under QA directory with the results of the tests
 
-* *Release Manager*
+h3. Release Manager
 
 !http://isa-group.github.io/aml/images/develpolicy-rm.png!
 
@@ -79,7 +79,7 @@ Diagram files:
 [[DiagramDevDetails]]
 [[DiagramRMDetails]]
 
-h3. Roles
+h2. Roles
 
 |_.Role                                      |_.Responsability                            |_.Assignee                     |
 |%{color:green}AML Maintainer%               |Coordinates the development                 |Juan Luis de la Fuente 
