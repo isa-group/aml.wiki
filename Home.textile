@@ -43,7 +43,9 @@ We recommend you to use "SourceTree":https://www.sourcetreeapp.com/ to handle re
 
 h3. First steps
 
-If this is your first time working with AML, clone the AML repository: http://clinker.isagroup.es/scm/git/aml
+If this is your first time working with AML, clone the AML repository:
+* HTTPS: https://github.com/isa-group/aml.git
+* SSH: git@github.com:isa-group/aml.git
 
 h3. Developers
 
