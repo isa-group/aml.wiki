@@ -7,7 +7,6 @@ This means:
 * focusing on official standards
 * emphasizing API design
 * emphasizing real use cases over theoretical possibilities
-* recognizing that documentation is as important as code
 
 But also accepting the inevitable presence of bugs, especially if they affect a small percentage of users and are easily worked around. 
 For those people who want to help to improve this project, we propose the development policy presented below.
