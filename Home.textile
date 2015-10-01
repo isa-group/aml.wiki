@@ -88,8 +88,6 @@ h2. Roles
 |_.Role                 |_.Responsability                   |_.Assignee                                          |
 |%AML Maintainer%       |Coordinates the development        |"Juan Luis de la Fuente":https://github.com/juanlu91
                                                              (jdelafuente@us.es)                                 |
-|%AML Developer%        |Development tasks                  |"Juan Luis de la Fuente":https://github.com/juanlu91
-                                                             (jdelafuente@us.es)                                 |
 |%AML Developer%        |Development tasks                  |"Carlos Müller":https://github.com/cmullercejas
                                                              (cmuller@us.es)                                     |
 |%AML Developer%        |Development tasks                  |"Antonio Gámez":https://github.com/ellocoyo
