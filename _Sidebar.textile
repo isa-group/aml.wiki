@@ -1,4 +1,4 @@
-** "Development information":https://github.com/isa-group/aml/wiki
+** "Home":https://github.com/isa-group/aml/wiki
 *** "Philosophy":https://github.com/isa-group/aml/wiki#philosophy
 *** "Reporting bugs":https://github.com/isa-group/aml/wiki#reporting-bugs
 *** "Style guidelines":https://github.com/isa-group/aml/wiki#style-guidelines
