@@ -38,7 +38,7 @@ h2. Development Policy
 
 First of all, see our "style guidelines":https://github.com/isa-group/aml/wiki#style-guidelines carefully.
 
-We recommend you to see the "Documentation":http://isa-group.github.io/aml/#doc and the "Javadoc":http://isa-group.github.io/aml/doc/
+We recommend you to see the "documentation":http://isa-group.github.io/aml/#doc and the "Javadoc":http://isa-group.github.io/aml/doc/
 
 AML uses git-flow philosophy. Please, read these guides carefully before start: "git-flow cheatsheet":http://danielkummer.github.io/git-flow-cheatsheet/ and "A successful Git branching model":http://nvie.com/posts/a-successful-git-branching-model/. 
 We recommend you to use "SourceTree":https://www.sourcetreeapp.com/ to handle repositories.
