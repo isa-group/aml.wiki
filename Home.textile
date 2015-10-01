@@ -1,112 +1,92 @@
-h2. Intro
+h3. Philosophy
 
-Supported features
+AML developers focus efforts on two goals: simplicity (so people can actually use the platform) and robustness (so they create things that work). They also attempts to provide a well-designed, maintainable, and stable library for the future.
 
-!http://clinker.isagroup.es/redmine/attachments/download/126/SupportedFeatures.png(Supported features)!
+This means:
 
----
-h2. Requirements
+* focusing on official standards
+* emphasizing API design
+* emphasizing real use cases over theoretical possibilities
+* recognizing that documentation is as important as code
 
-Mandatory requirements:
+But also accepting the inevitable presence of bugs, especially if they affect a small percentage of users and are easily worked around. 
+For those people who want to help to improve this project, we propose the development policy presented below.
 
-* "Java SE Development Kit":http://www.oracle.com/technetwork/es/java/javase/downloads/index.html
+h3. Reporting bugs
 
-Recommended:
+If you've found a bug, please add it to the issue tracker. The more specific you can be about the steps that lead to the problem, the better.
 
-* "Eclipse IDE for Java EE Developers":http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr
-* "IBM ILOG CPLEX Optimization Studio":https://www.ibm.com/developerworks/downloads/ws/ilogcplex/
+If a bug has been reported in the forums, feel free to copy it into the issue tracker. Summarize the issue and link to the original forum posting.
 
----
+h3. Style guidelines
 
-h2. Documentation
+Please, follow these rules in order to make your code easy to read and understand by everybody.
+Not all existing code follows these rules, but all new code is expected to.
 
-See the AML java documentation here: "doc":http://labs.isa.us.es/aml/doc/
+* Comments and logs should be in English
+* Remove unuseful comments
+* Use _Logger_ instead of _System.out.print_
+* Fully qualify imports
+* Remove unused imports
+* Try to keep your code without warnings
+* Don't ignore exceptions
+* Don't catch generic exception
 
----
+More about java code style "here":http://google-styleguide.googlecode.com/svn/trunk/javaguide.html
 
-h2. CHANGELOG
+h3. Development Policy
 
-"CHANGELOG":http://clinker.isagroup.es/redmine/projects/aml/repository/revisions/master/entry/CHANGELOG.txt
+First of all, see our "style guidelines":http://clinker.isagroup.es/redmine/projects/aml/wiki/Wiki#Style-guidelines carefully. Then, read our policy before start to develop.
 
-AML v0.5, 2015-09-28
------------------------
-- Support #1045
-- Feature #1072
-- Support #1087
-- Support #1088
-- Support #1090
-- Feature #1091
-- Support #1092
-- Feature #1093
+AML uses git-flow philosophy. Please, read these guides carefully before start: "git-flow cheatsheet":http://danielkummer.github.io/git-flow-cheatsheet/ and "A successful Git branching model":http://nvie.com/posts/a-successful-git-branching-model/. 
+We recommend you to use "SourceTree":https://www.sourcetreeapp.com/ to handle repositories.
 
-AML v0.4, 2015-09-10
------------------------
-- (Important) Feature #1055 added: iAgree syntax refactored.
-- Bug #925 fixed.
-- Bug #932 fixed.
-- Feature #686 added.
-- Feature #785 added.
-- Feature #821 added.
-- Feature #868 added.
-- Feature #877 added.
-- Feature #1056 added.
+* *First steps*
 
-AML v0.3, 2015-07-10
------------------------
-- Now Configuration properties are stored in map (id, object).
-- Monitorable properties are stored in map (id, object).
-- Guarantee terms are stored in map (id, object).
-- Creation constraints are stored in map (id, object).
-- Fixed AreCompliant operation.
-- Added test packs.
+If this is your first time working with AML, clone the AML repository: http://clinker.isagroup.es/scm/git/aml
 
-AML v0.2, 2015-07-02
------------------------
-- Added support for generating CPLEX Optimizer CSPModel.
-- Enum mapping bug fixed.
-- Store, AgreementManager and AgreementModel refactorized.
+* *Developers*
 
-AML v0.1.7, 2015-05-27
------------------------
-- Updated CSPWebReasoner endpoint (moved to dedicated server)
-- Fixed Config file.
-- Fixed bug: empty files after generation.
+!develpolicy-dev.png!
 
-AML v0.1.6, 2015-05-26
------------------------
-- Updated CSPWebReasoner.
+# Local test: Run mvn test command with the "core-tests" profile
+<pre>mvn test -Pcore-tests</pre>
+# Create file _#featureName.testresult_ under QA directory with the results of the tests
 
-AML v0.1.5, 2015-05-21
------------------------
-- Added support to "iff" and "exludes" expressions.
-- Added relational operator NEQ.
-- Fixed CSPModel objective function bug.
+* *Release Manager*
 
-AML v0.1.4, 2015-05-15 (Not tested)
------------------------
-- Constraints sum operation bug fixed.
-- Added objective function to CSPModel.
+!develpolicy-rm.png!
 
-AML v0.1.3, 2015-05-13 (Not tested)
------------------------
-- Fixed method "negate" of CSPModel.
-- Updated AreCompliant operation.
-- Added WhyAreNotCompliant operation first version.
+# Verify all QA tests submitted by developers
+# Update version in AgreementManagementLibrary/pom.xml
+# Update CHANGELOG.txt with the latest features/bugfixes
+# Resolve possible conflicts
+# Local test of the new AML version: Run mvn test command with the "full-tests" profile
+# Add test results to QA directory
+# Upload version to Nexus (develop)
+# Test canonical project compiled with AML version from Nexus#develop
+# if OK:
+## Upload version to Nexus (release)
+## Test canonical project compiled with AML version from Nexus#release
+## if OK:
+### Generate JAVADOC
+### Add release details in "News":http://clinker.isagroup.es/redmine/projects/aml/news
+### Inform developers about a new version of AML was released
 
-AML v0.1.2, 2015-05-06
------------------------
-- Updated model with definition and monitoring references.
-- Fixed AreCompliant operation.
-- Updated iAgree parser.
 
-AML v0.1.1, 2015-04-28
------------------------
-- Fixed AreCompliant operation.
 
-AML v0.1.0, 2015-04-27
------------------------
-- AML now support enum datatypes.
-- Added method to support AND constraints breaking.
-- AML now support WSAG old versions.
+Diagram files:
+[[DiagramDevDetails]]
+[[DiagramRMDetails]]
+
+h3. Roles
+
+|_.Role                                      |_.Responsability                            |_.Assignee                     |
+|%{color:green}AML Maintainer%               |Coordinates the development                 |Juan Luis de la Fuente 
+                                                                                           (jdelafuente@us.es)            |
+|%{color:midnightblue}AML Developer%         |Development tasks                           |Juan Luis de la Fuente 
+                                                                                           (jdelafuente@us.es)            |
+|%{color:midnightblue}AML Developer%         |Development tasks                           |Carlos Müller Cejás
+                                                                                           (cmuller@us.es)                |
 
 ---
