@@ -1,7 +1,6 @@
-** "Home":https://github.com/isa-group/aml/wiki
-** "Development":https://github.com/isa-group/aml/wiki/Development
-*** "Philosophy":https://github.com/isa-group/aml/wiki/Development#philosophy
-*** "Reporting bugs":https://github.com/isa-group/aml/wiki/Development#reporting-bugs
-*** "Style guidelines":https://github.com/isa-group/aml/wiki/Development#style-guidelines
-*** "Development Policy":https://github.com/isa-group/aml/wiki/Development#development-policy
-*** "Roles":https://github.com/isa-group/aml/wiki/Development#roles
+** "Development information":https://github.com/isa-group/aml/wiki
+*** "Philosophy":https://github.com/isa-group/aml/wiki#philosophy
+*** "Reporting bugs":https://github.com/isa-group/aml/wiki#reporting-bugs
+*** "Style guidelines":https://github.com/isa-group/aml/wiki#style-guidelines
+*** "Development Policy":https://github.com/isa-group/aml/wiki#development-policy
+*** "Roles":https://github.com/isa-group/aml/wiki#roles
