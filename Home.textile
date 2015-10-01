@@ -92,7 +92,7 @@ h2. Roles
                                                              (jdelafuente@us.es)                                 |
 |%AML Developer%        |Development tasks                  |Juan Luis de la Fuente 
                                                              (jdelafuente@us.es)                                 |
-|%AML Developer%        |Development tasks                  |Carlos Müller Cejás
+|%AML Developer%        |Development tasks                  |"Carlos Müller Cejás":https://github.com/cmullercejas
                                                              (cmuller@us.es)                                     |
 
 ---
