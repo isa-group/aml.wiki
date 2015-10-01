@@ -78,8 +78,8 @@ h3. Release Manager
 
 
 Diagram files:
-"Developers diagram details":https://github.com/isa-group/aml/wiki/Diagram-details
-[[DiagramRMDetails]]
+"Developers diagram details":https://github.com/isa-group/aml/wiki/Developers-diagram-details
+"Release Manager diagram details":https://github.com/isa-group/aml/wiki/Release-Manager-diagram-details
 
 h2. Roles
 
