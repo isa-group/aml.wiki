@@ -47,7 +47,7 @@ If this is your first time working with AML, clone the AML repository: http://cl
 
 * *Developers*
 
-!develpolicy-dev.png!
+!http://isa-group.github.io/aml/images/develpolicy-dev.png!
 
 # Local test: Run mvn test command with the "core-tests" profile
 <pre>mvn test -Pcore-tests</pre>
@@ -55,7 +55,7 @@ If this is your first time working with AML, clone the AML repository: http://cl
 
 * *Release Manager*
 
-!develpolicy-rm.png!
+!http://isa-group.github.io/aml/images/develpolicy-rm.png!
 
 # Verify all QA tests submitted by developers
 # Update version in AgreementManagementLibrary/pom.xml
