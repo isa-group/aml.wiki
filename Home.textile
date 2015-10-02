@@ -60,7 +60,7 @@ h3. Developers
 # Run mvn test command with the "core-tests" profile:
 <pre>mvn test -Pcore-tests</pre>
 # Create file _#featureName.testresult_ under QA directory with the result of the tests
-# Create the pull request in SourceTree. The following keywords will "close an issue":https://help.github.com/articles/closing-issues-via-commit-messages/ via commit message: If you want to , you can use these keywords:
+# Create the pull request in SourceTree. The following keywords will "close an issue":https://help.github.com/articles/closing-issues-via-commit-messages/ via commit message:
 
 * close
 * closes
