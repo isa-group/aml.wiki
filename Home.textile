@@ -46,7 +46,7 @@ If this is your first time working with AML, clone the AML repository:
 
 h3. Policies (Deprecated)
 
-We are designing new policies. Meanwhile, read these"policies":https://github.com/isa-group/aml/wiki/Policies-(Deprecated)
+We are designing new policies. Meanwhile, read these "policies":https://github.com/isa-group/aml/wiki/Policies-(Deprecated)
 
 
 h2. Roles
