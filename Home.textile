@@ -60,7 +60,11 @@ h3. Developers
 # Run mvn test command with the "core-tests" profile:
 <pre>mvn test -Pcore-tests</pre>
 # Create file _#featureName.testresult_ under QA directory with the result of the tests
-# Create the pull request. The following keywords will "close an issue":https://help.github.com/articles/closing-issues-via-commit-messages/ via commit message:
+# Create the pull request. 
+
+!https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/wiki-pull-request.gif!
+
+The following keywords will "close an issue":https://help.github.com/articles/closing-issues-via-commit-messages/ via commit message:
 
 * close
 * closes
@@ -71,9 +75,6 @@ h3. Developers
 * resolve
 * resolves
 * resolved
-
-!https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/wiki-pull-request.gif!
-
 
 h3. Release Manager
 
