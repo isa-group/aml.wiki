@@ -8,7 +8,6 @@ This means:
 * emphasizing API design
 * emphasizing real use cases over theoretical possibilities
 
-But also accepting the inevitable presence of bugs, especially if they affect a small percentage of users and are easily worked around. 
 For those people who want to help to improve this project, we propose the development policy presented below.
 
 AML uses git-flow philosophy. Please, read these guides carefully: "git-flow cheatsheet":http://danielkummer.github.io/git-flow-cheatsheet/ and "A successful Git branching model":http://nvie.com/posts/a-successful-git-branching-model/. We recommend you to use "SourceTree":https://www.sourcetreeapp.com/ to handle repositories.
