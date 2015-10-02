@@ -54,12 +54,14 @@ h3. Developers
 # Open a "new issue":https://github.com/isa-group/aml/issues/new
 # Use SourceTree to create a new feature branch or use the following git flow command:
 <pre>git flow feature start "#featID-title"</pre>
+!https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/wiki-new-feature.gif!
 # When you have finished working on the feature, there may be new changes committed by other developers, so you need to make a pull
 # Resolve possible conflicts
 # Run mvn test command with the "core-tests" profile:
 <pre>mvn test -Pcore-tests</pre>
 # Create file _#featureName.testresult_ under QA directory with the result of the tests
-# Create the pull request preferably with "SourceTree":https://confluence.atlassian.com/download/attachments/686859431/PullRequest.png
+# Create the pull request in "SourceTree":https://confluence.atlassian.com/download/attachments/686859431/PullRequest.png
+!https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/wiki-pull-request.gif!
 
 h3. Release Manager
 
