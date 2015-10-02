@@ -29,5 +29,5 @@ h3. Release Manager
 
 
 Diagram files:
-"Developers diagram details":https://github.com/isa-group/aml/wiki/Developers-diagram-details
-"Release Manager diagram details":https://github.com/isa-group/aml/wiki/Release-Manager-diagram-details
+"Developers diagram details":https://github.com/isa-group/aml/wiki/Developers-diagram-details-(Deprecated)
+"Release Manager diagram details":https://github.com/isa-group/aml/wiki/Release-Manager-diagram-details-(Deprecated)
