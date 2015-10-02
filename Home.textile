@@ -11,6 +11,8 @@ This means:
 But also accepting the inevitable presence of bugs, especially if they affect a small percentage of users and are easily worked around. 
 For those people who want to help to improve this project, we propose the development policy presented below.
 
+AML uses git-flow philosophy. Please, read these guides carefully: "git-flow cheatsheet":http://danielkummer.github.io/git-flow-cheatsheet/ and "A successful Git branching model":http://nvie.com/posts/a-successful-git-branching-model/. We recommend you to use "SourceTree":https://www.sourcetreeapp.com/ to handle repositories.
+
 h2. Reporting bugs
 
 If you've found a bug, please add it to the issue tracker. The more specific you can be about the steps that lead to the problem, the better.
@@ -34,12 +36,7 @@ More about java code style "here":http://google-styleguide.googlecode.com/svn/tr
 
 h2. Development Policy
 
-First of all, see our "style guidelines":https://github.com/isa-group/aml/wiki#style-guidelines carefully.
-
-We recommend you to see the "documentation":http://isa-group.github.io/aml/#doc and the "Javadoc":http://isa-group.github.io/aml/doc/
-
-AML uses git-flow philosophy. Please, read these guides carefully before start: "git-flow cheatsheet":http://danielkummer.github.io/git-flow-cheatsheet/ and "A successful Git branching model":http://nvie.com/posts/a-successful-git-branching-model/. 
-We recommend you to use "SourceTree":https://www.sourcetreeapp.com/ to handle repositories.
+First of all, read the "style guidelines":https://github.com/isa-group/aml/wiki#style-guidelines carefully. We recommend you to read the "documentation":http://isa-group.github.io/aml/#doc and the "Javadoc":http://isa-group.github.io/aml/doc/ before start to develop.
 
 h3. First steps
 
