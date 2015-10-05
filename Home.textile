@@ -43,10 +43,6 @@ If this is your first time working with AML, clone the AML repository:
 * HTTPS: https://github.com/isa-group/aml.git
 * SSH: git@github.com:isa-group/aml.git
 
-h3. Policies (Deprecated)
-
-We are designing new policies. Meanwhile, read these "policies":https://github.com/isa-group/aml/wiki/Policies-(Deprecated)
-
 h3. Developers
 
 !http://isa-group.github.io/aml/images/develpolicy-dev.png!
