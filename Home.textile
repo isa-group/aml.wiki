@@ -104,7 +104,7 @@ h2. Roles
                                                              (cmuller@us.es)                                     |
 |%AML Developer%        |Development tasks                  |"Antonio Gámez":https://github.com/ellocoyo
                                                              (antgamdia@us.es)                                   |
-|%AML Developer%        |Development tasks                  |Manuel Arenillas                                    |
+|%AML Developer%        |Development tasks                  |Manuel Arenillas                                    
                                                              (marenillas@us.es)                                  |
 
 
