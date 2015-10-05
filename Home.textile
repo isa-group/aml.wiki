@@ -85,7 +85,7 @@ h3. Release Manager
 # Add test results to QA directory
 # Update CHANGELOG.txt with the latest features/bugfixes
 # Generate JAVADOC
-# Add JAR to "Releases" folder in gh_pages branch
+# Add JAR to "releases" folder in gh_pages branch
 # Inform developers about a new version of AML was released
 
 
