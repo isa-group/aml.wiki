@@ -4,3 +4,4 @@
 *** "Style guidelines":https://github.com/isa-group/aml/wiki#style-guidelines
 *** "Development Policy":https://github.com/isa-group/aml/wiki#development-policy
 *** "Roles":https://github.com/isa-group/aml/wiki#roles
+*** "Supported features":https://github.com/isa-group/aml/wiki#supported-features
