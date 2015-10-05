@@ -111,3 +111,4 @@ h2. Roles
 h2. Supported features
 
 !https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/supported-features.png!
+!https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/matrix.png!
