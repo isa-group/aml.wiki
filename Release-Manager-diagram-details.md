@@ -33,7 +33,7 @@ Develop -> LocalDevelop: pull
 
 rnote over "LocalDevelop" #aqua: (3) Run tests
 
-Develop -> "release/v0.1.25": pull
+LocalDevelop -> "release/v0.1.25": pull
 
 rnote over "release/v0.1.25" #aqua: (4) Resolve possible conflicts
 rnote over "release/v0.1.25" #aqua: (5) Update version
