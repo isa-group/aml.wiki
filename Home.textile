@@ -81,7 +81,8 @@ h3. Release Manager
 # Run and verify tests with the pull requests merged
 # Resolve possible conflicts
 # Update version in AgreementManagementLibrary/pom.xml
-# Local test of the new AML version: Run mvn test command with the "full-tests" profile
+# Run mvn test command with the "core-tests" profile
+<pre>mvn test -Pcore-tests</pre>
 # Add test results to QA directory
 # Update CHANGELOG.txt with the latest features/bugfixes
 # Generate JAVADOC
