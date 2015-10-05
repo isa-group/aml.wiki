@@ -33,7 +33,7 @@ Please, follow these rules in order to make your code easy to read and understan
 
 More about java code style "here":http://google-styleguide.googlecode.com/svn/trunk/javaguide.html
 
-h2. Development Policy
+h2. Policies
 
 First of all, read the "style guidelines":https://github.com/isa-group/aml/wiki#style-guidelines carefully. We recommend you to read the "documentation":http://isa-group.github.io/aml/#doc and the "javadoc":http://isa-group.github.io/aml/doc/ before start to develop.
 
