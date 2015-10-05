@@ -106,5 +106,8 @@ h2. Roles
                                                              (antgamdia@us.es)                                   |
 |%AML Developer%        |Development tasks                  |Manuel Arenillas
                                                              (manuarelun@gmail.com)                              |
-
 ---
+
+h2. Supported features
+
+!https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/supported-features.png!
