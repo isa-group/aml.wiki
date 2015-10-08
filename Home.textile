@@ -110,10 +110,10 @@ h2. Roles
 
 h2. Supported features
 
-h3. Models
+h3. Model
 
 !https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/supported-features.png!
 
-h3. Operations
+h3. Operation
 
 !https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/matrix.png!
