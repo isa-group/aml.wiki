@@ -76,6 +76,7 @@ h3. Release Manager
 
 !http://isa-group.github.io/aml/images/develpolicy-rm.png!
 
+# Create Milestone in GitHub
 # Verify all QA tests submitted by developers
 # Review and merge all pull requests. Resolve conflicts if necessary
 # Run and verify tests with the pull requests merged
