@@ -53,8 +53,8 @@ h3. Developers
 !https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/wiki-new-feature.gif!
 # When you have finished working on the feature, there may be new changes committed by other developers, so you need to make a pull
 # Resolve possible conflicts
-# Run mvn test command with the "core-tests" profile:
-<pre>mvn test -Pcore-tests</pre>
+# Run mvn test command with the "aml-developer" profile:
+<pre>mvn test -Paml-developer</pre>
 # Create file _#featureName.testresult_ under QA directory with the result of the tests
 # Create the pull request. 
 
