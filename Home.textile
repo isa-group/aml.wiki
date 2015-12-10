@@ -47,12 +47,11 @@ h3. Developers
 
 !http://isa-group.github.io/aml/images/develpolicy-dev.png!
 
-# Open a "new issue":https://github.com/isa-group/aml/issues/new
+# Open a "new issue":https://github.com/isa-group/aml/issues/new in GitHub and describe the feature that will be available. "Link":https://guides.github.com/features/issues/#filtering this issue to the current milestone. Copy the #id of the issue (i.e. #224). If you decide to work on this feature/bug, assign it to you.
 # Use SourceTree to create a new feature branch or use the following git flow command:
 <pre>git flow feature start "#featID-title"</pre>
 !https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/wiki-new-feature.gif!
-# When you have finished working on the feature, there may be new changes committed by other developers, so you need to make a pull
-# Resolve possible conflicts
+# While you are developing, be aware of _develop_ remote branch updates by pulling them into your branch. If there is any conflict, resolve it.
 # Run mvn test command with the "aml-developer" profile:
 <pre>mvn test -Paml-developer</pre>
 # Create file _#featureName.testresult_ under QA directory with the result of the tests
