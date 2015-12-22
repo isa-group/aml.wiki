@@ -52,6 +52,7 @@ h3. Developers
 <pre>git flow feature start "#featID-title"</pre>
 !https://raw.githubusercontent.com/isa-group/aml/gh-pages/images/wiki-new-feature.gif!
 # While you are developing, be aware of _develop_ remote branch updates by pulling them into your branch. If there is any conflict, resolve it.
+# Create a new test in the test.core folder to test the new feature of fix. 
 # Run mvn test command with the "aml-developer" profile:
 <pre>mvn test -Paml-developer</pre>
 # Create file _#featureName.testresult_ under QA directory with the result of the tests
